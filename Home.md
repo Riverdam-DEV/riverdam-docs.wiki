@@ -1,5 +1,3 @@
-# Basic concepts
-
 Riverdam is designed to be easy to configure and use. It excels at one primary function: managing Feature Gates. The general idea is to use the Dashboard to plan your features and the API to check their status in each environment they are linked to.
 
 Once you are logged in, you can see the list of your projects from the Dashboard. The Dashboard provides an overview of all your projects, allowing you to manage and monitor the status of feature gates across different environments. You can easily navigate through your projects and access detailed information about each feature gate, including its current status, history, and any associated configurations.
