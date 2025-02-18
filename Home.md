@@ -27,7 +27,9 @@ This will allow you to toggle their status independently. Moreover, once the lin
 
 ![image](https://github.com/user-attachments/assets/c5c3e5ab-5933-41c5-9b70-1d86d43bdcd5)
 
-On each Feature-Environment link, it is possible to create *Rules*. Rules allow you to define specific conditions and behaviors for your features within each environment. By setting up rules, you can control how and when features are enabled or disabled, ensuring that they behave as expected under different circumstances.
+## Creating Rules
+
+On each Feature-Environment link, it is possible to create *Rules*. Rules are probably one of the most interesting functionalities of Riverdam. They allow you to define specific conditions and behaviors for your features within each environment. By setting up rules, you can control how and when features are enabled or disabled, ensuring that they behave as expected under different circumstances.
 
 ![image](https://github.com/user-attachments/assets/567e311e-eaa2-4e50-b031-4fecc63d634e)
 
