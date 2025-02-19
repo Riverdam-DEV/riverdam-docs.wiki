@@ -45,5 +45,5 @@ Applications represent your own software projects. They will expose the read-onl
 
 ![image](https://github.com/user-attachments/assets/df5a213b-458b-407d-bc02-8881f4d95838)
 
-
+The complete API documentation and playground can be found on [https://api.riverdam.dev/scalar](https://api.riverdam.dev/scalar)
 
