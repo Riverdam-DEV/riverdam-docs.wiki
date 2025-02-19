@@ -1,5 +1,12 @@
 Riverdam is designed to be easy to configure and use. It excels at one primary function: managing Feature Gates. The general idea is to use the Dashboard to plan your features and the API to check their status in each environment they are linked to.
 
+Before accessing the Dashboard, the first step is to create an account. We are currently partnering with [Auth0](https://auth0.com/) to offer a safe and secure login experience. Upon your first login, your account will need to be verified. You will receive an email within a few minutes. 
+
+#### If you don't receive it, make sure to check your spam folder.
+
+
+## Accessing the Dashboard
+
 Once you are logged in, you can see the list of your projects from the Dashboard. The Dashboard provides an overview of all your projects, allowing you to manage and monitor the status of feature gates across different environments. You can easily navigate through your projects and access detailed information about each feature gate, including its current status, history, and any associated configurations.
 
 ![image](https://github.com/user-attachments/assets/c5565dd7-d1b6-4244-8a7b-ad1605561268)
