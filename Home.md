@@ -52,5 +52,21 @@ Applications represent your own software projects. They will expose the read-onl
 
 ![image](https://github.com/user-attachments/assets/df5a213b-458b-407d-bc02-8881f4d95838)
 
-The complete API documentation and playground can be found on [https://api.riverdam.dev/scalar](https://api.riverdam.dev/scalar)
+The complete API documentation and playground can be found on [https://api.riverdam.dev/scalar](https://api.riverdam.dev/scalar).
+
+## Evaluating Rules
+
+If you have added rules to a Feature, it will be required for you to populate the "context" when calling the  [Evaluation API](https://api.riverdam.dev/scalar/#tag/features/POST/api/features/{name}/{env}).
+
+For example, suppose we've added a `user` rule like this one:
+
+![image](https://github.com/user-attachments/assets/77d090f0-8eec-4ca6-b200-67d9ba5f7087)
+
+All you need to do now is to pass a JSON object in the body of the POST request that matches the value you have set:
+
+![image](https://github.com/user-attachments/assets/1042b181-4fef-4bd4-ab20-dca7106ab6d0)
+
+This ensures that the context provided aligns with the rules you have defined for the feature, allowing the Evaluation API to accurately determine the feature's status based on the specified conditions.
+
+
 
