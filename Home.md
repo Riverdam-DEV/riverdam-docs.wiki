@@ -2,7 +2,7 @@ Riverdam is designed to be easy to configure and use. It excels at one primary f
 
 Before accessing the Dashboard, the first step is to create an account. We are currently partnering with [Auth0](https://auth0.com/) to offer a safe and secure login experience. Upon your first login, your account will need to be verified. You will receive an email within a few minutes. 
 
-#### If you don't receive it, make sure to check your spam folder.
+_**If you don't receive it, make sure to check your spam folder.**_
 
 
 ## Accessing the Dashboard
